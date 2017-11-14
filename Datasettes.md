@@ -1,3 +1,19 @@
-* https://fivethirtyeight.datasettes.com/ - data derived from https://github.com/fivethirtyeight/data
-* https://parlgov.datasettes.com/ - worldwide political data from http://www.parlgov.org/
-* https://polar-bears.now.sh/ - USGS Alaska Science Center data from https://alaska.usgs.gov/products/data.php?dataid=130 - here’s how it was built: https://gist.github.com/simonw/9f8bf23b37a42d7628c4dcc4bba10253
+## FiveThirtyEight
+
+https://fivethirtyeight.datasettes.com/ - data derived from https://github.com/fivethirtyeight/data
+
+## ParlGov
+
+https://parlgov.datasettes.com/ - worldwide political data from http://www.parlgov.org/
+
+## Polar Bears
+
+https://polar-bears.now.sh/ - USGS Alaska Science Center data from https://alaska.usgs.gov/products/data.php?dataid=130 - here’s how it was built: https://gist.github.com/simonw/9f8bf23b37a42d7628c4dcc4bba10253
+
+## Australian Open Data
+
+https://australian-dunnies.now.sh/ - public toilets in Australia, from https://data.gov.au/dataset/national-public-toilet-map
+
+https://australian-dogs.now.sh/ - a number of different dog registration databases, pulled from https://data.sa.gov.au/data/dataset?q=dog+registration
+
+Here's [an example query showing the most common names of Chihuahuas registered in Australia](https://australian-dogs.now.sh/australian-dogs-3ba9628?sql=select+name%2C+count%28*%29+as+n+from+%28%0D%0A%0D%0Aselect+upper%28"Animal+name"%29+as+name+from+%5BAdelaide-City-Council-dog-registrations-2013%5D+where+Breed+like+"CHIHUAHUA"%0D%0A%0D%0Aunion+all%0D%0A%0D%0Aselect+upper%28Animal_Name%29+as+name+from+%5BAdelaide-City-Council-dog-registrations-2014%5D+where+Breed_Description+like+"CHIHUAHUA"%0D%0A%0D%0Aunion+all+%0D%0A%0D%0Aselect+upper%28Animal_Name%29+as+name+from+%5BAdelaide-City-Council-dog-registrations-2015%5D+where+Breed_Description+like+"CHIHUAHUA"%0D%0A%0D%0Aunion+all%0D%0A%0D%0Aselect+upper%28"AnimalName"%29+as+name+from+%5BCity-of-Port-Adelaide-Enfield-Dog_Registrations_2016%5D+where+AnimalBreed+like+"CHIHUAHUA"%0D%0A%0D%0Aunion+all%0D%0A%0D%0Aselect+upper%28"Animal+Name"%29+as+name+from+%5BMitcham-dog-registrations-2015%5D+where+Breed+like+"CHIHUAHUA"%0D%0A%0D%0Aunion+all%0D%0A%0D%0Aselect+upper%28"DOG_NAME"%29+as+name+from+%5Bburnside-dog-registrations-2015%5D+where+DOG_BREED+like+"CHIHUAHUA"%0D%0A%0D%0Aunion+all+%0D%0A%0D%0Aselect+upper%28"Animal_Name"%29+as+name+from+%5Bcity-of-playford-2015-dog-registration%5D+where+Breed_Description+like+"CHIHUAHUA"%0D%0A%0D%0Aunion+all%0D%0A%0D%0Aselect+upper%28"Animal+Name"%29+as+name+from+%5Bcity-of-prospect-dog-registration-details-2016%5D+where"Breed+Description"+like+"CHIHUAHUA"%0D%0A%0D%0A%29+group+by+name+order+by+n+desc%3B)

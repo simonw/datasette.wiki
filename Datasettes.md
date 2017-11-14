@@ -1,3 +1,3 @@
 * https://fivethirtyeight.datasettes.com/ - data derived from https://github.com/fivethirtyeight/data
 * https://parlgov.datasettes.com/ - worldwide political data from http://www.parlgov.org/
-* https://polar-bears.now.sh/ - USGS Alaska Science Center data from https://alaska.usgs.gov/products/data.php?dataid=130
+* https://polar-bears.now.sh/ - USGS Alaska Science Center data from https://alaska.usgs.gov/products/data.php?dataid=130 - here’s how it was built: https://gist.github.com/simonw/9f8bf23b37a42d7628c4dcc4bba10253

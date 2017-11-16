@@ -10,6 +10,10 @@ https://fivethirtyeight.datasettes.com/ - data derived from https://github.com/f
 
 https://parlgov.datasettes.com/ - worldwide political data from http://www.parlgov.org/
 
+## Google Trends
+
+https://google-trends.datasettes.com/ - data published by https://trends.google.com/trends/ from https://github.com/GoogleTrends/data
+
 ## Polar Bears
 
 https://polar-bears.now.sh/ - USGS Alaska Science Center data from https://alaska.usgs.gov/products/data.php?dataid=130 - here’s how it was built: https://gist.github.com/simonw/9f8bf23b37a42d7628c4dcc4bba10253

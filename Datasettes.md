@@ -1,3 +1,7 @@
+## Lahman’s Baseball Database
+
+https://baseballdb.lawlesst.net/ - published by Ted Lawless: http://lawlesst.github.io/notebook/baseball-datasette.html
+
 ## NHS Hospitals
 
 https://nhs-england-hospitals.now.sh/ from https://data.gov.uk/dataset/hospitals_ built by @tomdyson

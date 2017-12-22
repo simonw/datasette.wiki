@@ -1,3 +1,9 @@
+## San Francisco Open Data
+
+https://san-francisco.datasettes.com/ - various datasets derived from https://data.sfgov.org/browse
+
+https://simonwillison.net/2017/Nov/25/new-in-datasette/ has various tutorials relating to this data.
+
 ## VICE News Police Shootings
 
 https://vice-police-shootings.now.sh/vice-bc7c892/ViceNews_FullOISData

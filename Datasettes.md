@@ -1,6 +1,6 @@
 ## San Francisco Open Data
 
-https://san-francisco.datasettes.com/ - various datasets derived from https://data.sfgov.org/browse
+https://san-francisco.datasettes.com/ - datasets derived from https://data.sfgov.org/browse
 
 https://simonwillison.net/2017/Nov/25/new-in-datasette/ has various tutorials relating to this data.
 

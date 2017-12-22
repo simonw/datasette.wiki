@@ -1,3 +1,9 @@
+## VICE News Police Shootings
+
+https://vice-police-shootings.now.sh/vice-bc7c892/ViceNews_FullOISData
+
+Notes on how this was created: https://gist.github.com/simonw/6785c842e6b0849aee3a9b1ef59d492e
+
 ## Lahman’s Baseball Database
 
 https://baseballdb.lawlesst.net/ - published by Ted Lawless: http://lawlesst.github.io/notebook/baseball-datasette.html

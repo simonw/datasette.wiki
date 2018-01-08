@@ -10,6 +10,10 @@ https://vice-police-shootings.now.sh/vice-bc7c892/ViceNews_FullOISData
 
 Notes on how this was created: https://gist.github.com/simonw/6785c842e6b0849aee3a9b1ef59d492e
 
+## Himalayan Database
+
+This is not yet hosted publicly, but Raffaele Messuti‏ provides step-by-step instructions in [From Visual FoxPro GUI to JSON API with Datasette](https://gist.github.com/atomotic/61542deb5d1e77a5ff842658b75982ef) for converting http://himalayandatabase.com/ to SQLite for exploration with Datasette.
+
 ## Lahman’s Baseball Database
 
 https://baseballdb.lawlesst.net/ - published by Ted Lawless: http://lawlesst.github.io/notebook/baseball-datasette.html

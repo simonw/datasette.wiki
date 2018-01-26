@@ -49,3 +49,7 @@ Here's [an example query showing the most common names of Chihuahuas registered 
 ## New York Cultural Institutions
 
 https://nyc-cultural-institutions.now.sh/ - libraries and museums from https://github.com/mgiraldo/nyc-cultural-institutions-map
+
+## US Census Gazetteer
+
+All of the TSV data from https://www.census.gov/geo/maps-data/data/gazetteer2017.html in Datasette: https://us-census-gazetteer-2017.now.sh/

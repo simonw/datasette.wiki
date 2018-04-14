@@ -1,3 +1,9 @@
+## Wireless Telegraphy Register
+
+https://wtr-api.herokuapp.com/
+
+A browsable interface to the UK's register of business radio licenses, built by @russss. Demonstrates the new units mechanism added in Datasette 0.18, e.g. https://wtr-api.herokuapp.com/wtr-663ea99/license_frequency?frequency__gt=50GHz&height__lt=50ft
+
 ## San Francisco Open Data
 
 https://san-francisco.datasettes.com/ - datasets derived from https://data.sfgov.org/browse
@@ -53,10 +59,3 @@ https://nyc-cultural-institutions.now.sh/ - libraries and museums from https://g
 ## US Census Gazetteer
 
 All of the TSV data from https://www.census.gov/geo/maps-data/data/gazetteer2017.html in Datasette: https://us-census-gazetteer-2017.now.sh/
-
-## Wireless Telegraphy Register
-
-https://wtr-api.herokuapp.com/
-
-A browsable interface to the UK's register of business radio licenses, built by @russss
-

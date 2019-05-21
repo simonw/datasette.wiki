@@ -1,3 +1,9 @@
+## Public Data Release of Stack Overflow’s 2019 Developer Survey
+
+Hosted here: https://2019-stackoverflow-datasette.glitch.me/
+
+Read more about it on [the Glitch blog](https://glitch.com/culture/discover-insights-explore-developer-survey-results-2019/) and [the Stack Overflow blog](https://stackoverflow.blog/2019/05/21/public-data-release-of-stack-overflows-2019-developer-survey/).
+
 ## Global Power Plants Database
 
 https://global-power-plants.datasettes.com

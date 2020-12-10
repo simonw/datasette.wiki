@@ -24,12 +24,6 @@ Deployed automatically when the underlying data changes by https://github.com/si
 
 https://register-of-members-interests.datasettes.com/ - background here: https://simonwillison.net/2018/Apr/25/register-members-interests/ source code here: https://github.com/simonw/register-of-members-interests
 
-## Wireless Telegraphy Register
-
-https://wtr-api.herokuapp.com/
-
-A browsable interface to the UK's register of business radio licenses, built by @russss. Demonstrates the new units mechanism added in Datasette 0.18, e.g. https://wtr-api.herokuapp.com/wtr-663ea99/license_frequency?frequency__gt=50GHz&height__lt=50ft
-
 ## San Francisco Open Data
 
 https://san-francisco.datasettes.com/ - datasets derived from https://data.sfgov.org/browse
